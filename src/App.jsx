@@ -4,11 +4,12 @@ import Adocao from './routes/Adocao'
 import Home from './routes/Home'
 import ListarPet from './routes/ListarPet'
 import Login from './routes/Login'
+import Nav from './components/Nav'
+import Footer from './components/Footer'
 
 
 
 function App() {
-
 
   return (
     <BrowserRouter>
